@@ -10,7 +10,7 @@
 <main>
 <nav><a href="../privacy.html" lang="ja" hreflang="ja">日本語</a><span aria-current="page">English</span><a href="../ko/privacy.html" lang="ko" hreflang="ko">한국어</a><a href="../zh-Hant/privacy.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></nav>
 <h1>Bider Privacy Policy</h1>
-<p>Effective date: December 27, 2026</p>
+<p>Effective date: December 28, 2026</p>
 <p>Bider is an app for iPhone, iPad, and Mac that saves web pages you care about, organizes them with tags, and notifies you on the dates you set. This page explains what information Bider handles and where it goes.</p>
 <h2>Summary</h2>
 <ul>
@@ -29,18 +29,19 @@
 </ul>
 <h2>Syncing with iCloud</h2>
 <p>The information above is synced between devices signed in to the same Apple Account. Images and icons are not synced and are stored on each device separately (images you choose yourself are kept only on the device where you chose them). Your data is stored in your private area of Apple's iCloud. <strong>The developer can't see this area.</strong> Apple's privacy policy applies to how iCloud handles your data.</p>
+<p>When you add the lock tag to a link or archive it on one device, search (Spotlight) and notifications on your other devices are updated after the change reaches them. On a device where Bider isn't running, this may not happen until you next open Bider.</p>
 <p>If you don't want to use iCloud, you can turn off syncing for Bider in Settings (System Settings on Mac) → [your name] → iCloud.</p>
 <h2>Getting page previews</h2>
 <p>To show the title and image of a page you saved, the app <strong>connects directly to the website at the saved URL</strong>. This is the same kind of connection as opening the page in a browser.</p>
 <ul>
-<li>As with normal browsing, the website receives connection information such as your IP address</li>
-<li>What the app gets is never sent to the developer</li>
-<li>The app doesn't connect to addresses on your local network, such as devices in your home</li>
+<li>As with normal browsing, the website (including any site it redirects to and the servers that host its images) receives connection information such as your IP address</li>
+<li>What the app fetches is never sent to the developer</li>
+<li>If a saved URL points to an address on your local network, such as a device in your home, the app doesn't connect to it</li>
 <li>The site's icon is also fetched in the same connection</li>
 <li>Your other synced devices fetch previews themselves in the same way</li>
-<li>If you turn on “Fetch and Show Descriptions” in Settings, the app connects to the same site once more to read the page's description (off by default). Cookies and similar data are not sent with this request</li>
+<li>If you turn on “Fetch and Show Descriptions” in Settings → Page Info, the app connects to the same site once more to read the page's description (off by default). Cookies and similar data are not sent with this request</li>
 <li>While your device is in Low Data Mode, previews are not fetched automatically</li>
-<li>If you turn off “Fetch Previews” in Settings, the app no longer connects to the pages you save</li>
+<li>If you turn off “Fetch Previews” in Settings → Page Info, the app no longer connects to the pages you save</li>
 </ul>
 <h2>Adding dates to Calendar</h2>
 <p>You can add a link's dates to the calendar on your device. This happens only when you choose to do it.</p>
@@ -53,11 +54,10 @@
 <h2>Reading links you copied</h2>
 <p>The app reads what you copied only when you do something that saves a copied link, such as using the Paste button, “Save to Bider” in Shortcuts, or “Save Copied Link” in Control Center. It reads it only to find the link, doesn't use it for anything else, and doesn't send it anywhere. iOS may ask you to confirm when it is read from Shortcuts and similar places.</p>
 <h2>Camera (scanning QR codes)</h2>
-<p>The camera is used only when you tap “Scan QR Code,” to read the link in the code. Photos and video are not saved or sent anywhere.</p>
-<h2>Search on your device (Spotlight), widgets, and Shortcuts</h2>
+<p>The camera is used only when you tap “QR Code” on the New Link screen, to read the link in the code. Photos and video are not saved or sent anywhere.</p>
+<h2>Search on your device (Spotlight) and Shortcuts</h2>
 <ul>
 <li>The titles and site names of saved links appear in your device's search (Spotlight). This index is made only on your device and leaves out links with the lock tag and archived links</li>
-<li>Widgets on the Home Screen and Lock Screen only read data on your device. Links with the lock tag are not shown</li>
 <li>“Today's Dates” in Siri and Shortcuts creates its response on your device. Links with the lock tag are left out</li>
 </ul>
 <h2>Translation</h2>
@@ -65,10 +65,10 @@
 <h2>Notifications</h2>
 <p>All notifications are created on your device, and their contents are not sent anywhere. Notifications for links with the lock tag don't show the title or the name of the date.</p>
 <h2>Face ID, Touch ID, and passcode</h2>
-<p>Your device's authentication is used when you show links hidden with the lock tag. iOS does the authentication, and the app never receives your biometric information.</p>
+<p>Your device's authentication is used when you show links hidden with the lock tag, and when you export a backup that includes them. iOS does the authentication, and the app never receives your biometric information.</p>
 <p>The lock is <strong>meant to prevent casual snooping on your screen</strong>. It doesn't encrypt your data and doesn't guarantee that its contents stay secret.</p>
 <h2>Crash information</h2>
-<p>Technical information may reach the developer through Apple when the app quits unexpectedly only if you have turned on “Share With App Developers” in your device's settings. It doesn't include the URLs, notes, or other content you saved. You can change this in Settings → Privacy &amp; Security → Analytics &amp; Improvements.</p>
+<p>Only if you have turned on “Share With App Developers” in your device's settings, technical information may reach the developer through Apple when the app quits unexpectedly. The app never writes the URLs, notes, or other content you saved into this information. You can change this in Settings → Privacy &amp; Security → Analytics &amp; Improvements.</p>
 <h2>Backup files and importing bookmarks</h2>
 <p>Backup files you export from Settings are kept only where you choose to save them. These files are not encrypted, and they include links hidden with the lock tag, so take care where you keep them. When you import browser bookmarks (an HTML file), the app only reads the file you choose, on your device.</p>
 <h2>Contacting us</h2>
@@ -79,10 +79,11 @@
 <li>It is deleted from the Google Forms responses and from email within one year after the matter is closed. If you want it deleted sooner, let us know through the form</li>
 <li>Opening the form connects your device to Google. <a href="https://policies.google.com/privacy">Google's privacy policy</a> applies to how Google handles your data</li>
 </ul>
-<p>In the app, Settings → Help &amp; Contact → Contact shows information that helps with troubleshooting: the app and OS versions, the type of device, the number of links, tags, dates, and notifications, and the iCloud status. You can look at it, then copy it and open the form. Whether you paste it is up to you. It doesn't include the URLs, titles, tag names, or notes of your links. <strong>The app never sends it automatically.</strong></p>
+<p>In the app, Settings → Help &amp; Contact → Contact shows information that helps with troubleshooting: the app and OS versions, the type of device, the number of links (including archived ones), tags, dates, and notifications, the iCloud status, and when it last synced. You can look at it, then copy it and open the form. Whether you paste it is up to you. It doesn't include the URLs, titles, tag names, or notes of your links. <strong>The app never sends it automatically.</strong></p>
 <h2>Deleting your data</h2>
 <ul>
-<li>You can delete each link in the app</li>
+<li>You can delete each link in the app. Its image and icon stored on the device are removed once the deletion can no longer be undone</li>
+<li>Images and icons left on your other devices are removed when you open Bider on them a week or more after the change syncs</li>
 <li>Deleting the app removes the data on that device</li>
 <li>Data left in iCloud can be deleted from the iCloud storage screen in Settings (System Settings on Mac) → [your name] → iCloud</li>
 <li>What you sent through the contact form will be deleted if you ask through the form</li>
